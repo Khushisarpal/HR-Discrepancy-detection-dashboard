@@ -66,54 +66,18 @@ Moderate Change	3–5 days
 Major Change	6+ days
 
 This helps HR prioritize critical issues.
-
-## 📊 Dashboard Features
-🔹 1. KPI Summary
-Total discrepancies
-DOJ discrepancies
-Grade discrepancies
-🔹 2. Bucket Bar Chart (Core Insight)
-
-Visualizes distribution of discrepancies by severity:
-
-Highlights how many employees fall into each bucket
-Enables quick risk assessment
-🔹 3. Detailed Discrepancy Table
-
-Includes:
-
-Employee details
-DOJ comparison (week-on-week)
-Grade comparison
-Day difference
-Discrepancy flags
-
-👉 Used for deep-dive analysis
-
-🔹 4. Conditional Formatting
-Red → Major discrepancies
-Yellow → Moderate
-Neutral → No change
-
-Improves readability and decision-making.
-
-🔹 5. Interactive Filters
-Entity / Department
-Discrepancy type
-Approval status
-🚫 Handling HR Approval Constraint
-Problem:
+# 🚫 Handling HR Approval Constraint
+### Problem:
 
 Raw data does not include a remarks column for approved changes.
 
-Solution:
+### Solution:
 Created a manual HR Approval Override Table
 Merged with discrepancy data
 Filtered out approved records from final discrepancy view
 
 👉 Ensures only actionable discrepancies are highlighted
-
-🔁 Automation & Scalability
+## 🔁 Automation & Scalability
 Implemented parameterized column renaming
 Designed for weekly refresh workflow:
 Upload new PBA dumps
@@ -121,7 +85,6 @@ Update parameter (e.g., WeekSuffix)
 Refresh dashboard
 
 👉 No need to rebuild logic every week
-
 ## 🛠️ Tools & Technologies
 Power BI
 Power Query (M Language)
