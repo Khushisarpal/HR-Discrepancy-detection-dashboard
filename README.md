@@ -78,11 +78,11 @@ Filtered out approved records from final discrepancy view
 
 👉 Ensures only actionable discrepancies are highlighted
 ## 🔁 Automation & Scalability
-Implemented parameterized column renaming
-Designed for weekly refresh workflow:
-Upload new PBA dumps
-Update parameter (e.g., WeekSuffix)
-Refresh dashboard
+- Implemented parameterized column renaming
+- Designed for weekly refresh workflow:
+     - Upload new PBA dumps
+     - Update parameter (e.g., WeekSuffix)
+     - Refresh dashboard
 
 👉 No need to rebuild logic every week
 ## 🛠️ Tools & Technologies
