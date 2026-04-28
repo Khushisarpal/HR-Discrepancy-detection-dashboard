@@ -90,6 +90,8 @@ Refresh dashboard
 - Power Query (M Language)
 - DAX
 - Excel (Data Source)
+
+  
 🔹 📈 Business Impact
 - Reduced manual data validation effort
 - Improved data accuracy and governance
@@ -97,16 +99,21 @@ Enabled HR to:
 - Identify discrepancies instantly
 - Focus only on unapproved changes
 - Prioritize issues based on severity
+
+  
 🔹 🧠 Key Learnings
 - Building scalable ETL pipelines in Power Query
 - Designing business-driven dashboards
 - Handling missing data scenarios with practical workarounds
 - Translating raw discrepancies into actionable insights
+
+  
 🔹 📌 Future Improvements
 - Automate HR approval tracking via integrated data source
 - Add historical trend analysis across multiple weeks
 - Implement alerts for high-risk discrepancies
 - Deploy dashboard to Power BI Service with scheduled refresh
+
 👩‍💻 Author
 
 Khushi Sarpal
