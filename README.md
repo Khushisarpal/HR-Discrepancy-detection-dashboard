@@ -25,12 +25,12 @@ Risk of incorrect reporting
 
 A dynamic discrepancy dashboard that:
 
-Compares weekly datasets
-Flags inconsistencies automatically
-Quantifies the magnitude of change (in days)
-Categorizes discrepancies into meaningful buckets
-Excludes HR-approved changes using a custom override mechanism
-🧩 Data Pipeline & Transformation
+🔹 Compares weekly datasets
+🔹 Flags inconsistencies automatically
+🔹 Quantifies the magnitude of change (in days)
+🔹 Categorizes discrepancies into meaningful buckets
+🔹 Excludes HR-approved changes using a custom override mechanism
+## 🧩 Data Pipeline & Transformation
 ### 🔹 Data Sources
 Weekly PBA raw dumps (Excel)
 Fields used:
